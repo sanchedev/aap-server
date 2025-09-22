@@ -1,0 +1,11 @@
+{
+  "tasks": {
+    "dev": "deno run --watch --allow-env --allow-net --allow-read main.ts"
+  },
+  "imports": {
+    "@types/express": "npm:@types/express@5.0.3",
+    "express": "npm:express@5.1.0",
+    "socket.io": "npm:socket.io@4.8.1",
+    "@std/dotenv/load": "jsr:@std/dotenv/load"
+  }
+}
